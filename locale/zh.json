@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话删除",
+    "description": "在会话右键菜单中添加“删除会话”，可永久移除不需要的会话。",
+    "detail": "docs/DETAIL.md"
+  }
+}

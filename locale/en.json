@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Delete",
+    "description": "Adds a Delete session action to the session context menu to permanently remove unwanted conversations and their local logs.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
